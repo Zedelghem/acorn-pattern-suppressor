@@ -2,3 +2,5 @@
 *.acplugin/
 /test
 *.ppm
+*.zip
+release.sh

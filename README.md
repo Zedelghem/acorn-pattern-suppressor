@@ -21,7 +21,16 @@ try the plugin on.*
 
 ## Install
 
-You need a Mac with Acorn and Apple's command line tools (`xcode-select --install`).
+### Download
+
+1. Download the zip from the [latest release](https://github.com/Zedelghem/acorn-pattern-suppressor/releases/latest) and unzip it.
+2. In Acorn, choose **Help ▸ Open Acorn's App Support Folder**.
+3. Move `Pattern Suppressor.acplugin` into the `Plug-Ins` folder there and restart Acorn.
+
+### Build from source
+
+You need a Mac with Acorn and Apple's command line tools (`xcode-select --install`). The full
+Xcode app is not required.
 
 ```sh
 git clone https://github.com/Zedelghem/acorn-pattern-suppressor.git
@@ -99,7 +108,7 @@ results.
 
 | File | Purpose |
 |------|---------|
-| `ps_core.h` | The whole algorithm in portable C. No Apple dependencies. |
+| `ps_core.h` | The whole algorithm in plain C. It uses nothing from macOS, so it can be compiled and tested on any platform. |
 | `PatternSuppressor.m` | The Acorn plugin: menu items, and Core Image ↔ float buffer. |
 | `Info.plist` | Bundle metadata. |
 | `build.sh` | Build and install. |
